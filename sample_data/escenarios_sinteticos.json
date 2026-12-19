@@ -1,0 +1,16 @@
+{
+  "formula": "cost * quantity",
+  "scenarios": {
+    "base": {"cost": 100, "quantity": 100},
+    "optimista": {"cost": 90, "quantity": 115},
+    "pesimista": {"cost": 115, "quantity": 85}
+  },
+  "monte_carlo": {
+    "iterations": 10000,
+    "seed": 42,
+    "variables": {
+      "cost": {"distribution": "uniform", "low": 90, "high": 110},
+      "quantity": {"distribution": "triangular", "low": 80, "mode": 100, "high": 130}
+    }
+  }
+}

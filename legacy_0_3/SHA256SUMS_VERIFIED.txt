@@ -1,0 +1,8 @@
+SHA-256 verificados contra el manifiesto incluido en la extracción LabForense0.3.txt:
+
+ceb10383fb11ebd75b772234d080eee992628e539837417b4608ff9005f3893a  app/core.py
+5c927419dc4a8dc0ceeb393dd04c9c4cd65f6596d79ad1de01dcd21667d75630  app/main.py
+960f76bcbfa3a9a21889f2ffe73598cb50f9726371a4f1c21bf75c7166bf0d56  tests/test_core.py
+714129629b82cba3c34e0696885ee21c89d112096ae6d9f43274182d9d9ec22a  tests/test_app.py
+
+Estos resultados verifican los cuatro archivos listados, no la integridad del paquete ZIP completo ni la disponibilidad de todos los archivos de configuración.

@@ -1,0 +1,7 @@
+codigo,categoria,importe,demanda,observacion
+00123,Obras,"1 234,50",100,Registro ficticio A
+00124,Obras,"2 000,50",120,Registro ficticio B
+00125,Servicios,"0,30",80,Registro ficticio C
+00126,Servicios,N/D,95,Valor no disponible
+00127,Obras,incorrecto,105,Texto no numérico
+00128,Servicios,"10 000,00",110,Registro ficticio D

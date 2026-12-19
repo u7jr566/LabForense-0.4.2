@@ -1,0 +1,12 @@
+# Lock directo de LabForense 0.4.
+# Nota: esta sesión no tuvo acceso a PyPI; no fue posible resolver ni calcular hashes
+# de todas las dependencias transitivas. requirements.txt fija versiones directas.
+# Para crear un lock transitivo con hashes en el equipo de instalación:
+# python -m pip install pip-tools && pip-compile --generate-hashes -o requirements-lock-hashed.txt requirements.txt
+streamlit==1.68.0
+duckdb==2.0.0
+pyarrow==26.0.1
+openpyxl==3.1.5
+pypdf==5.9.0
+python-docx==1.2.0
+reportlab==4.4.9
